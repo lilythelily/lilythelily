@@ -1,4 +1,7 @@
-<a href="https://ibb.co/xspCPmd"><img src="https://i.ibb.co/Ctk1NJD/pandas.jpg" alt="pandas" border="0" width = "60%"></a>
+<!-- <a href="https://ibb.co/xspCPmd"><img src="https://i.ibb.co/Ctk1NJD/pandas.jpg" alt="pandas" border="0" width = "60%"></a> -->
+
+<img width="1000" height="1000" alt="panda" src="https://github.com/user-attachments/assets/fe3be770-b1c3-414a-9e0a-e75fdc9d6cc5" />
+
 
 - 🙋🏻 Hi, I'm Kaori from 🇯🇵Japan.
 - ⛵️ I embarked on a 💻 Frontend dev journey, while working as a UI/UX/Graphic designer.
