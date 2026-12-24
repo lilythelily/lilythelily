@@ -4,7 +4,7 @@
 
 
 - 🙋🏻 Hi, I'm Kaori from 🇯🇵Japan.
-- ⛵️ I am a UI/UX designer who is on a 💻 Front-end dev journey.
+- 💻 Front-end developer, UI/UX designer, Graphic Designer, Botanical Illustrator
 - 🥸 Best advices for learning to code I have received so far are:
 - - Do not beat yourself up.
   - Be brave enough to suck at something new.
